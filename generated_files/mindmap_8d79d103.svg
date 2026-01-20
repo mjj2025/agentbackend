@@ -1,0 +1,515 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
+<rect width="1600" height="1200" fill="#ffffff"/>
+<defs>
+<style>
+.node-text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+</style>
+</defs>
+<ellipse cx="803" cy="603" rx="90" ry="55" fill="#00000020" />
+<ellipse cx="800" cy="600" rx="90" ry="55" fill="#4A90D9" />
+<text x="800" y="608" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="bold" class="node-text">机器学习</text>
+<line x1="800" y1="600" x2="800.0" y2="320.0" stroke="#666666" stroke-width="2.5" />
+<ellipse cx="800.0" cy="320.0" rx="60" ry="35" fill="#E74C3C" opacity="0.95" />
+<text x="800.0" y="325.0" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="500" class="node-text">基础与流程</text>
+<line x1="800.0" y1="320.0" x2="745.0" y2="224.73720558371173" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="745.0" cy="224.73720558371173" rx="50" ry="25" fill="#E74C3C" opacity="0.85" />
+<text x="745.0" y="229.73720558371173" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">关键概念</text>
+<line x1="745.0" y1="224.73720558371173" x2="667.0577136594005" y2="179.7372055837117" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="619.0577136594005" y="159.7372055837117" width="96" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="667.0577136594005" y="184.7372055837117" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">样本、特征、标签</text>
+<line x1="745.0" y1="224.73720558371173" x2="700.0" y2="146.79491924311225" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="646.0" y="126.79491924311225" width="108" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="700.0" y="151.79491924311225" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">训练/验证/测试集</text>
+<line x1="745.0" y1="224.73720558371173" x2="745.0" y2="134.73720558371173" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="705.0" y="114.73720558371173" width="80" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="745.0" y="139.73720558371173" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">泛化能力</text>
+<line x1="800.0" y1="320.0" x2="800.0" y2="210.0" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="800.0" cy="210.0" rx="50" ry="25" fill="#E74C3C" opacity="0.85" />
+<text x="800.0" y="215.0" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">工作流程</text>
+<line x1="800.0" y1="210.0" x2="736.3603896932108" y2="146.36038969321072" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="696.3603896932108" y="126.36038969321072" width="80" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="736.3603896932108" y="151.36038969321072" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">数据收集</text>
+<line x1="800.0" y1="210.0" x2="759.1408550234407" y2="129.8094128230469" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="719.1408550234407" y="109.8094128230469" width="80" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="759.1408550234407" y="134.8094128230469" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">数据清洗</text>
+<line x1="800.0" y1="210.0" x2="785.9208981463793" y2="121.1080493464376" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="745.9208981463793" y="101.1080493464376" width="80" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="785.9208981463793" y="126.1080493464376" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">特征工程</text>
+<line x1="800.0" y1="210.0" x2="814.0791018536207" y2="121.1080493464376" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="772.0791018536207" y="101.1080493464376" width="84" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="814.0791018536207" y="126.1080493464376" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">模型选择与训练</text>
+<line x1="800.0" y1="210.0" x2="840.8591449765593" y2="129.8094128230469" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="800.8591449765593" y="109.8094128230469" width="80" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="840.8591449765593" y="134.8094128230469" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">评估与迭代</text>
+<line x1="800.0" y1="210.0" x2="863.6396103067893" y2="146.36038969321072" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="823.6396103067893" y="126.36038969321072" width="80" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="863.6396103067893" y="151.36038969321072" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">部署与监控</text>
+<line x1="800.0" y1="320.0" x2="855.0" y2="224.73720558371176" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="855.0" cy="224.73720558371176" rx="50" ry="25" fill="#E74C3C" opacity="0.85" />
+<text x="855.0" y="229.73720558371176" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">偏差-方差权衡</text>
+<line x1="855.0" y1="224.73720558371176" x2="855.0" y2="134.73720558371176" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="813.0" y="114.73720558371176" width="84" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="855.0" y="139.73720558371176" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">高偏差：欠拟合</text>
+<line x1="855.0" y1="224.73720558371176" x2="900.0" y2="146.79491924311228" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="858.0" y="126.79491924311228" width="84" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="900.0" y="151.79491924311228" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">高方差：过拟合</text>
+<line x1="855.0" y1="224.73720558371176" x2="932.9422863405995" y2="179.73720558371176" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="892.9422863405995" y="159.73720558371176" width="80" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="932.9422863405995" y="184.73720558371176" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">正则化与早停</text>
+<line x1="800" y1="600" x2="964.5798706418925" y2="373.4752415750147" stroke="#666666" stroke-width="2.5" />
+<ellipse cx="964.5798706418925" cy="373.4752415750147" rx="60" ry="35" fill="#27AE60" opacity="0.95" />
+<text x="964.5798706418925" y="378.4752415750147" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="500" class="node-text">学习类型</text>
+<line x1="964.5798706418925" y1="373.4752415750147" x2="976.0780016013344" y2="264.0778330845046" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="976.0780016013344" cy="264.0778330845046" rx="50" ry="25" fill="#27AE60" opacity="0.85" />
+<text x="976.0780016013344" y="269.0778330845046" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">监督学习</text>
+<line x1="976.0780016013344" y1="264.0778330845046" x2="954.3050309973644" y2="176.75121771966494" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="914.3050309973644" y="156.75121771966494" width="80" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="954.3050309973644" y="181.75121771966494" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">任务类型</text>
+<line x1="954.3050309973644" y1="176.75121771966494" x2="915.1615277544121" y2="118.71858764081202" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="880.1615277544121" y="102.71858764081202" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="915.1615277544121" y="123.71858764081202" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">回归</text>
+<line x1="954.3050309973644" y1="176.75121771966494" x2="961.6220234261001" y2="107.13468504388581" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="926.6220234261001" y="91.13468504388581" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="961.6220234261001" y="112.13468504388581" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">分类</text>
+<line x1="976.0780016013344" y1="264.0778330845046" x2="1015.5314048123514" y2="183.1863689175796" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="975.5314048123514" y="163.1863689175796" width="80" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="1015.5314048123514" y="188.1863689175796" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">常见算法</text>
+<line x1="1015.5314048123514" y1="183.1863689175796" x2="992.7416340003505" y2="117.00006862562743" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="957.7416340003505" y="101.00006862562743" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="992.7416340003505" y="122.00006862562743" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">线性回归</text>
+<line x1="1015.5314048123514" y1="183.1863689175796" x2="1014.3097363617416" y2="113.19703025663223" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="979.3097363617416" y="97.19703025663223" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1014.3097363617416" y="118.19703025663223" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">逻辑回归</text>
+<line x1="1015.5314048123514" y1="183.1863689175796" x2="1035.997424142943" y2="116.24503600016713" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="995.9974241429429" y="100.24503600016713" width="80" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1035.997424142943" y="121.24503600016713" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">决策树/随机森林</text>
+<line x1="1015.5314048123514" y1="183.1863689175796" x2="1055.6817553569247" y2="125.84572581735019" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1005.6817553569247" y="109.84572581735019" width="100" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1055.6817553569247" y="130.84572581735017" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">支持向量机(SVM)</text>
+<line x1="1015.5314048123514" y1="183.1863689175796" x2="1071.4358905156619" y2="141.05931729693623" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1031.4358905156619" y="125.05931729693623" width="80" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1071.4358905156619" y="146.05931729693623" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">K近邻(KNN)</text>
+<line x1="1015.5314048123514" y1="183.1863689175796" x2="1081.7177051043036" y2="160.39659810557865" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1046.7177051043036" y="144.39659810557865" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1081.7177051043036" y="165.39659810557865" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">朴素贝叶斯</text>
+<line x1="964.5798706418925" y1="373.4752415750147" x2="1029.2362483940647" y2="284.4833721937705" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="1029.2362483940647" cy="284.4833721937705" rx="50" ry="25" fill="#27AE60" opacity="0.85" />
+<text x="1029.2362483940647" y="289.4833721937705" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">无监督学习</text>
+<line x1="1029.2362483940647" y1="284.4833721937705" x2="1038.6438100881535" y2="194.97640161062589" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="998.6438100881535" y="174.97640161062589" width="80" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="1038.6438100881535" y="199.97640161062589" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">聚类</text>
+<line x1="1038.6438100881535" y1="194.97640161062589" x2="1010.1722450728475" y2="131.02821957564382" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="975.1722450728475" y="115.02821957564382" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1010.1722450728475" y="136.02821957564382" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">K-Means</text>
+<line x1="1038.6438100881535" y1="194.97640161062589" x2="1045.9608025168893" y2="125.35986893484676" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1010.9608025168893" y="109.35986893484676" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1045.9608025168893" y="130.35986893484676" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">层次聚类</text>
+<line x1="1038.6438100881535" y1="194.97640161062589" x2="1079.7887777486267" y2="138.34521200437956" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1044.7887777486267" y="122.34521200437956" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1079.7887777486267" y="143.34521200437956" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">DBSCAN</text>
+<line x1="1029.2362483940647" y1="284.4833721937705" x2="1082.1369211003873" y2="211.67184270002525" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1042.1369211003873" y="191.67184270002525" width="80" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="1082.1369211003873" y="216.67184270002525" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">降维</text>
+<line x1="1082.1369211003873" y1="211.67184270002525" x2="1089.4539135291232" y2="142.05531002424613" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1054.4539135291232" y="126.05531002424613" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1089.4539135291232" y="147.05531002424613" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">PCA</text>
+<line x1="1082.1369211003873" y1="211.67184270002525" x2="1123.2818887608605" y2="155.04065309377893" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1088.2818887608605" y="139.04065309377893" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1123.2818887608605" y="160.04065309377893" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">t-SNE</text>
+<line x1="1082.1369211003873" y1="211.67184270002525" x2="1146.0851031353693" y2="183.20027768471925" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1111.0851031353693" y="167.20027768471925" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1146.0851031353693" y="188.20027768471925" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">LDA</text>
+<line x1="1029.2362483940647" y1="284.4833721937705" x2="1111.4553395818987" y2="247.8770743169485" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1071.4553395818987" y="227.8770743169485" width="80" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="1111.4553395818987" y="252.8770743169485" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">异常检测</text>
+<line x1="1111.4553395818987" y1="247.8770743169485" x2="1161.8091256056043" y2="199.2509883848187" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1126.8091256056043" y="183.2509883848187" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1161.8091256056043" y="204.2509883848187" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">孤立森林</text>
+<line x1="1111.4553395818987" y1="247.8770743169485" x2="1181.2848231000864" y2="242.99412115485973" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1146.2848231000864" y="226.99412115485973" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1181.2848231000864" y="247.99412115485973" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">基于密度的方法</text>
+<line x1="964.5798706418925" y1="373.4752415750147" x2="1065.0698709825785" y2="328.7342108366767" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="1065.0698709825785" cy="328.7342108366767" rx="50" ry="25" fill="#27AE60" opacity="0.85" />
+<text x="1065.0698709825785" y="333.7342108366767" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">强化学习</text>
+<line x1="1065.0698709825785" y1="328.7342108366767" x2="1129.8104530130572" y2="266.21495749536695" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1089.8104530130572" y="246.21495749536695" width="80" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="1129.8104530130572" y="271.21495749536695" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">核心元素</text>
+<line x1="1129.8104530130572" y1="266.21495749536695" x2="1131.0321214636672" y2="196.22561883441955" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1096.0321214636672" y="180.22561883441955" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1131.0321214636672" y="201.22561883441955" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">状态(S)</text>
+<line x1="1129.8104530130572" y1="266.21495749536695" x2="1157.7228878378244" y2="202.0207522884083" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1122.7228878378244" y="186.0207522884083" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1157.7228878378244" y="207.0207522884083" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">动作(A)</text>
+<line x1="1129.8104530130572" y1="266.21495749536695" x2="1180.1642390367629" y2="217.58887156323715" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1145.1642390367629" y="201.58887156323715" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1180.1642390367629" y="222.58887156323715" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">奖励(R)</text>
+<line x1="1129.8104530130572" y1="266.21495749536695" x2="1194.939682771799" y2="240.55987162466616" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1159.939682771799" y="224.55987162466616" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1194.939682771799" y="245.55987162466616" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">策略(π)</text>
+<line x1="1129.8104530130572" y1="266.21495749536695" x2="1199.7997916740046" y2="267.4366259459768" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1164.7997916740046" y="251.4366259459768" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1199.7997916740046" y="272.4366259459768" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">价值函数</text>
+<line x1="1065.0698709825785" y1="328.7342108366767" x2="1154.8506355059628" y2="322.45612819970546" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1114.8506355059628" y="302.45612819970546" width="80" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="1154.8506355059628" y="327.45612819970546" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">算法</text>
+<line x1="1154.8506355059628" y1="322.45612819970546" x2="1205.2044215296685" y2="273.83004226757566" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1155.2044215296685" y="257.83004226757566" width="100" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1205.2044215296685" y="278.83004226757566" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">Q-Learning</text>
+<line x1="1154.8506355059628" y1="322.45612819970546" x2="1221.6717697633042" y2="301.60100852701174" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1186.6717697633042" y="285.60100852701174" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1221.6717697633042" y="306.60100852701174" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">SARSA</text>
+<line x1="1154.8506355059628" y1="322.45612819970546" x2="1223.9239427538434" y2="333.80858281709516" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1188.9239427538434" y="317.80858281709516" width="70" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1223.9239427538434" y="338.80858281709516" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">DQN</text>
+<line x1="1154.8506355059628" y1="322.45612819970546" x2="1211.4818251122092" y2="363.6010958601786" stroke="#666666" stroke-width="1" stroke-dasharray="5,3"/>
+<rect x="1136.4818251122092" y="347.6010958601786" width="150" height="32" rx="8" fill="#27AE60" opacity="0.65" />
+<text x="1211.4818251122092" y="368.6010958601786" text-anchor="middle" fill="#333333" font-size="11" font-weight="500" class="node-text">Policy Gradient</text>
+<line x1="800" y1="600" x2="1066.295824562643" y2="513.4752415750147" stroke="#666666" stroke-width="2.5" />
+<ellipse cx="1066.295824562643" cy="513.4752415750147" rx="60" ry="35" fill="#F39C12" opacity="0.95" />
+<text x="1066.295824562643" y="518.4752415750147" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="500" class="node-text">深度学习</text>
+<line x1="1066.295824562643" y1="513.4752415750147" x2="1124.5869436282956" y2="420.18995099780784" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="1124.5869436282956" cy="420.18995099780784" rx="50" ry="25" fill="#F39C12" opacity="0.85" />
+<text x="1124.5869436282956" y="425.18995099780784" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">神经网络基础</text>
+<line x1="1124.5869436282956" y1="420.18995099780784" x2="1127.7278983315207" y2="330.24477656608923" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1087.7278983315207" y="310.24477656608923" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="1127.7278983315207" y="335.24477656608923" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">前馈网络</text>
+<line x1="1124.5869436282956" y1="420.18995099780784" x2="1172.279677409284" y2="343.8656223437295" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1064.279677409284" y="323.8656223437295" width="216" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="1172.279677409284" y="348.8656223437295" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">激活函数(ReLU/Sigmoid)</text>
+<line x1="1124.5869436282956" y1="420.18995099780784" x2="1204.052226985599" y2="377.93751034707765" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1164.052226985599" y="357.93751034707765" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="1204.052226985599" y="382.93751034707765" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">反向传播</text>
+<line x1="1066.295824562643" y1="513.4752415750147" x2="1160.2530331365008" y2="456.273467502801" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="1160.2530331365008" cy="456.273467502801" rx="50" ry="25" fill="#F39C12" opacity="0.85" />
+<text x="1160.2530331365008" y="461.273467502801" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">CNN</text>
+<line x1="1160.2530331365008" y1="456.273467502801" x2="1216.4839994454571" y2="386.00200510190166" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1176.4839994454571" y="366.00200510190166" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="1216.4839994454571" y="391.00200510190166" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">卷积与池化</text>
+<line x1="1160.2530331365008" y1="456.273467502801" x2="1248.4980777545388" y2="438.5869726448463" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1188.4980777545388" y="418.5869726448463" width="120" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="1248.4980777545388" y="443.5869726448463" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">图像分类/检测/分割</text>
+<line x1="1066.295824562643" y1="513.4752415750147" x2="1175.9311622475386" y2="504.5257873615503" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="1175.9311622475386" cy="504.5257873615503" rx="56" ry="25" fill="#F39C12" opacity="0.85" />
+<text x="1175.9311622475386" y="509.5257873615503" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">RNN/序列模型</text>
+<line x1="1175.9311622475386" y1="504.5257873615503" x2="1239.939933728451" y2="441.25749219324075" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1199.939933728451" y="421.25749219324075" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="1239.939933728451" y="446.25749219324075" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">RNN</text>
+<line x1="1175.9311622475386" y1="504.5257873615503" x2="1261.5262487141024" y2="476.71425786780503" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1221.5262487141024" y="456.71425786780503" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="1261.5262487141024" y="481.71425786780503" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">LSTM</text>
+<line x1="1175.9311622475386" y1="504.5257873615503" x2="1264.9035170022787" y2="518.0875014640037" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1224.9035170022787" y="498.0875014640037" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="1264.9035170022787" y="523.0875014640037" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">GRU</text>
+<line x1="1175.9311622475386" y1="504.5257873615503" x2="1249.353276371514" y2="556.575697616669" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1207.353276371514" y="536.575697616669" width="84" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="1249.353276371514" y="561.575697616669" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">时间序列/语音</text>
+<line x1="1066.295824562643" y1="513.4752415750147" x2="1168.2860485649896" y2="554.681966850765" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="1168.2860485649896" cy="554.681966850765" rx="77" ry="25" fill="#F39C12" opacity="0.85" />
+<text x="1168.2860485649896" y="559.681966850765" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">Transformer</text>
+<line x1="1168.2860485649896" y1="554.681966850765" x2="1257.410174751731" y2="542.156387764359" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1217.410174751731" y="522.156387764359" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="1257.410174751731" y="547.156387764359" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">注意力机制</text>
+<line x1="1168.2860485649896" y1="554.681966850765" x2="1251.7325954760006" y2="588.396560258197" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1211.7325954760006" y="568.396560258197" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="1251.7325954760006" y="593.396560258197" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">自注意力</text>
+<line x1="1168.2860485649896" y1="554.681966850765" x2="1223.695581344299" y2="625.60293467537" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1181.695581344299" y="605.60293467537" width="84" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="1223.695581344299" y="630.60293467537" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">NLP与多模态</text>
+<line x1="800" y1="600" x2="1066.295824562643" y2="686.5247584249853" stroke="#666666" stroke-width="2.5" />
+<ellipse cx="1066.295824562643" cy="686.5247584249853" rx="60" ry="35" fill="#9B59B6" opacity="0.95" />
+<text x="1066.295824562643" y="691.5247584249853" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="500" class="node-text">数据与特征工程</text>
+<line x1="1066.295824562643" y1="686.5247584249853" x2="1173.8920606433617" y2="663.6544724350317" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="1173.8920606433617" cy="663.6544724350317" rx="50" ry="25" fill="#9B59B6" opacity="0.85" />
+<text x="1173.8920606433617" y="668.6544724350317" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">数据清洗</text>
+<line x1="1173.8920606433617" y1="663.6544724350317" x2="1240.7750949363272" y2="603.4327178627345" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1200.7750949363272" y="583.4327178627345" width="80" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="1240.7750949363272" y="608.4327178627345" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">缺失值处理</text>
+<line x1="1173.8920606433617" y1="663.6544724350317" x2="1261.9253447094043" y2="644.9424202614334" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1221.9253447094043" y="624.9424202614334" width="80" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="1261.9253447094043" y="649.9424202614334" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">异常值处理</text>
+<line x1="1173.8920606433617" y1="663.6544724350317" x2="1259.4871471099254" y2="691.466001928777" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1217.4871471099254" y="671.466001928777" width="84" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="1259.4871471099254" y="696.466001928777" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">重复值与一致性</text>
+<line x1="1066.295824562643" y1="686.5247584249853" x2="1170.91204135511" y2="720.5166278062295" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="1170.91204135511" cy="720.5166278062295" rx="50" ry="25" fill="#9B59B6" opacity="0.85" />
+<text x="1170.91204135511" y="725.5166278062295" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">特征处理</text>
+<line x1="1170.91204135511" y1="720.5166278062295" x2="1258.9453254211526" y2="701.8045756326312" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1216.9453254211526" y="681.8045756326312" width="84" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="1258.9453254211526" y="706.8045756326312" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">归一化/标准化</text>
+<line x1="1170.91204135511" y1="720.5166278062295" x2="1256.5071278216737" y2="748.3281572999748" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1154.5071278216737" y="728.3281572999748" width="204" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="1256.5071278216737" y="753.3281572999748" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">编码(One-Hot/Label)</text>
+<line x1="1170.91204135511" y1="720.5166278062295" x2="1231.1337959274072" y2="787.399662099195" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1189.1337959274072" y="767.399662099195" width="84" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="1231.1337959274072" y="792.399662099195" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">特征交互与构造</text>
+<line x1="1066.295824562643" y1="686.5247584249853" x2="1139.9001912621175" y2="768.2706892274987" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="1139.9001912621175" cy="768.2706892274987" rx="50" ry="25" fill="#9B59B6" opacity="0.85" />
+<text x="1139.9001912621175" y="773.2706892274987" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">特征选择</text>
+<line x1="1139.9001912621175" y1="768.2706892274987" x2="1225.4952777286812" y2="796.082218721244" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1141.4952777286812" y="776.082218721244" width="168" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="1225.4952777286812" y="801.082218721244" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">Filter(相关性/卡方)</text>
+<line x1="1139.9001912621175" y1="768.2706892274987" x2="1200.1219458344146" y2="835.1537235204642" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1128.1219458344146" y="815.1537235204642" width="144" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="1200.1219458344146" y="840.1537235204642" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">Wrapper(RFE)</text>
+<line x1="1139.9001912621175" y1="768.2706892274987" x2="1158.6122434357158" y2="856.3039732935412" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1068.6122434357158" y="836.3039732935412" width="180" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="1158.6122434357158" y="861.3039732935412" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">Embedded(L1/L2)</text>
+<line x1="800" y1="600" x2="964.5798706418925" y2="826.5247584249853" stroke="#666666" stroke-width="2.5" />
+<ellipse cx="964.5798706418925" cy="826.5247584249853" rx="60" ry="35" fill="#1ABC9C" opacity="0.95" />
+<text x="964.5798706418925" y="831.5247584249853" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="500" class="node-text">评估与指标</text>
+<line x1="964.5798706418925" y1="826.5247584249853" x2="1065.0698709825785" y2="871.2657891633233" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="1065.0698709825785" cy="871.2657891633233" rx="50" ry="25" fill="#1ABC9C" opacity="0.85" />
+<text x="1065.0698709825785" y="876.2657891633233" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">回归指标</text>
+<line x1="1065.0698709825785" y1="871.2657891633233" x2="1154.576841565723" y2="861.8582274692345" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1106.576841565723" y="841.8582274692345" width="96" height="40" rx="8" fill="#1ABC9C" opacity="0.75" />
+<text x="1154.576841565723" y="866.8582274692345" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">MSE/RMSE</text>
+<line x1="1065.0698709825785" y1="871.2657891633233" x2="1147.2889621704126" y2="907.8720870401454" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1107.2889621704126" y="887.8720870401454" width="80" height="40" rx="8" fill="#1ABC9C" opacity="0.75" />
+<text x="1147.2889621704126" y="912.8720870401454" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">MAE</text>
+<line x1="1065.0698709825785" y1="871.2657891633233" x2="1117.9705436889012" y2="944.0773186570686" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1077.9705436889012" y="924.0773186570686" width="80" height="40" rx="8" fill="#1ABC9C" opacity="0.75" />
+<text x="1117.9705436889012" y="949.0773186570686" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">R²</text>
+<line x1="964.5798706418925" y1="826.5247584249853" x2="1029.2362483940647" y2="915.5166278062295" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="1029.2362483940647" cy="915.5166278062295" rx="50" ry="25" fill="#1ABC9C" opacity="0.85" />
+<text x="1029.2362483940647" y="920.5166278062295" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">分类指标</text>
+<line x1="1029.2362483940647" y1="915.5166278062295" x2="1116.5628637589043" y2="937.2895984101996" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1076.5628637589043" y="917.2895984101996" width="80" height="40" rx="8" fill="#1ABC9C" opacity="0.75" />
+<text x="1116.5628637589043" y="942.2895984101996" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">准确率</text>
+<line x1="1029.2362483940647" y1="915.5166278062295" x2="1097.502470895463" y2="974.1657784001604" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1055.502470895463" y="954.1657784001604" width="84" height="40" rx="8" fill="#1ABC9C" opacity="0.75" />
+<text x="1097.502470895463" y="979.1657784001604" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">精确率/召回率</text>
+<line x1="1029.2362483940647" y1="915.5166278062295" x2="1063.919482346885" y2="998.5652477982193" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1023.9194823468849" y="978.5652477982193" width="80" height="40" rx="8" fill="#1ABC9C" opacity="0.75" />
+<text x="1063.919482346885" y="1003.5652477982193" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">F1</text>
+<line x1="1029.2362483940647" y1="915.5166278062295" x2="1022.9581657570934" y2="1005.2973923296137" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="980.9581657570934" y="985.2973923296137" width="84" height="40" rx="8" fill="#1ABC9C" opacity="0.75" />
+<text x="1022.9581657570934" y="1010.2973923296137" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">ROC/AUC</text>
+<line x1="964.5798706418925" y1="826.5247584249853" x2="976.0780016013344" y2="935.9221669154954" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="976.0780016013344" cy="935.9221669154954" rx="50" ry="25" fill="#1ABC9C" opacity="0.85" />
+<text x="976.0780016013344" y="940.9221669154954" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">验证方法</text>
+<line x1="976.0780016013344" y1="935.9221669154954" x2="1028.978674307657" y2="1008.7336964092407" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="988.978674307657" y="988.7336964092407" width="80" height="40" rx="8" fill="#1ABC9C" opacity="0.75" />
+<text x="1028.978674307657" y="1013.7336964092407" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">K折交叉验证</text>
+<line x1="976.0780016013344" y1="935.9221669154954" x2="985.4855632954233" y2="1025.4291374986399" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="945.4855632954233" y="1005.4291374986399" width="80" height="40" rx="8" fill="#1ABC9C" opacity="0.75" />
+<text x="985.4855632954233" y="1030.4291374986399" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">留一法</text>
+<line x1="976.0780016013344" y1="935.9221669154954" x2="939.4717037245125" y2="1018.1412581033295" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="899.4717037245125" y="998.1412581033295" width="80" height="40" rx="8" fill="#1ABC9C" opacity="0.75" />
+<text x="939.4717037245125" y="1023.1412581033295" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">分层抽样</text>
+<line x1="800" y1="600" x2="800.0" y2="880.0" stroke="#666666" stroke-width="2.5" />
+<ellipse cx="800.0" cy="880.0" rx="60" ry="35" fill="#E67E22" opacity="0.95" />
+<text x="800.0" y="885.0" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="500" class="node-text">训练与调优</text>
+<line x1="800.0" y1="880.0" x2="855.0" y2="975.2627944162882" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="855.0" cy="975.2627944162882" rx="50" ry="25" fill="#E67E22" opacity="0.85" />
+<text x="855.0" y="980.2627944162882" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">正则化</text>
+<line x1="855.0" y1="975.2627944162882" x2="932.9422863405995" y2="1020.2627944162882" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="884.9422863405995" y="1000.2627944162882" width="96" height="40" rx="8" fill="#E67E22" opacity="0.75" />
+<text x="932.9422863405995" y="1025.2627944162882" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">L1/Lasso</text>
+<line x1="855.0" y1="975.2627944162882" x2="900.0" y2="1053.2050807568876" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="852.0" y="1033.2050807568876" width="96" height="40" rx="8" fill="#E67E22" opacity="0.75" />
+<text x="900.0" y="1058.2050807568876" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">L2/Ridge</text>
+<line x1="855.0" y1="975.2627944162882" x2="855.0" y2="1065.2627944162882" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="813.0" y="1045.2627944162882" width="84" height="40" rx="8" fill="#E67E22" opacity="0.75" />
+<text x="855.0" y="1070.2627944162882" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">Dropout</text>
+<line x1="800.0" y1="880.0" x2="800.0" y2="990.0" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="800.0" cy="990.0" rx="50" ry="25" fill="#E67E22" opacity="0.85" />
+<text x="800.0" y="995.0" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">超参数优化</text>
+<line x1="800.0" y1="990.0" x2="845.0" y2="1067.9422863405994" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="805.0" y="1047.9422863405994" width="80" height="40" rx="8" fill="#E67E22" opacity="0.75" />
+<text x="845.0" y="1072.9422863405994" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">网格搜索</text>
+<line x1="800.0" y1="990.0" x2="800.0" y2="1080.0" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="760.0" y="1060.0" width="80" height="40" rx="8" fill="#E67E22" opacity="0.75" />
+<text x="800.0" y="1085.0" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">随机搜索</text>
+<line x1="800.0" y1="990.0" x2="755.0" y2="1067.9422863405994" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="715.0" y="1047.9422863405994" width="80" height="40" rx="8" fill="#E67E22" opacity="0.75" />
+<text x="755.0" y="1072.9422863405994" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">贝叶斯优化</text>
+<line x1="800.0" y1="880.0" x2="745.0" y2="975.2627944162882" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="745.0" cy="975.2627944162882" rx="50" ry="25" fill="#E67E22" opacity="0.85" />
+<text x="745.0" y="980.2627944162882" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">优化与稳定</text>
+<line x1="745.0" y1="975.2627944162882" x2="745.0" y2="1065.2627944162882" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="705.0" y="1045.2627944162882" width="80" height="40" rx="8" fill="#E67E22" opacity="0.75" />
+<text x="745.0" y="1070.2627944162882" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">学习率调度</text>
+<line x1="745.0" y1="975.2627944162882" x2="700.0" y2="1053.2050807568876" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="592.0" y="1033.2050807568876" width="216" height="40" rx="8" fill="#E67E22" opacity="0.75" />
+<text x="700.0" y="1058.2050807568876" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">早停(Early Stopping)</text>
+<line x1="745.0" y1="975.2627944162882" x2="667.0577136594005" y2="1020.2627944162882" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="613.0577136594005" y="1000.2627944162882" width="108" height="40" rx="8" fill="#E67E22" opacity="0.75" />
+<text x="667.0577136594005" y="1025.2627944162882" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">批归一化/权重衰减</text>
+<line x1="800" y1="600" x2="635.4201293581075" y2="826.5247584249853" stroke="#666666" stroke-width="2.5" />
+<ellipse cx="635.4201293581075" cy="826.5247584249853" rx="64" ry="35" fill="#E74C3C" opacity="0.95" />
+<text x="635.4201293581075" y="831.5247584249853" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="500" class="node-text">生产与MLOps</text>
+<line x1="635.4201293581075" y1="826.5247584249853" x2="643.0933414699613" y2="936.256803953566" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="643.0933414699613" cy="936.256803953566" rx="50" ry="25" fill="#E74C3C" opacity="0.85" />
+<text x="643.0933414699613" y="941.256803953566" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">部署方式</text>
+<line x1="643.0933414699613" y1="936.256803953566" x2="693.4207027823285" y2="1010.8701854835197" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="653.4207027823285" y="990.8701854835197" width="80" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="693.4207027823285" y="1015.8701854835197" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">API服务</text>
+<line x1="643.0933414699613" y1="936.256803953566" x2="649.3714241069325" y2="1026.0375684769501" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="609.3714241069325" y="1006.0375684769501" width="80" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="649.3714241069325" y="1031.0375684769501" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">批量推理</text>
+<line x1="643.0933414699613" y1="936.256803953566" x2="603.6399382589443" y2="1017.148268120491" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="563.6399382589443" y="997.148268120491" width="80" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="603.6399382589443" y="1022.148268120491" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">边缘设备</text>
+<line x1="635.4201293581075" y1="826.5247584249853" x2="593.0295100824382" y2="928.028627304084" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="593.0295100824382" cy="928.028627304084" rx="50" ry="25" fill="#E74C3C" opacity="0.85" />
+<text x="593.0295100824382" y="933.028627304084" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">监控与维护</text>
+<line x1="593.0295100824382" y1="928.028627304084" x2="604.5172583898917" y2="1017.2924589427976" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="562.5172583898917" y="997.2924589427976" width="84" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="604.5172583898917" y="1022.2924589427976" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">数据/概念漂移</text>
+<line x1="593.0295100824382" y1="928.028627304084" x2="558.3462761296178" y2="1011.0772472960739" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="516.3462761296178" y="991.0772472960739" width="84" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="558.3462761296178" y="1016.0772472960739" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">性能监控与告警</text>
+<line x1="593.0295100824382" y1="928.028627304084" x2="521.4686383979018" y2="982.6092249899772" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="479.4686383979018" y="962.6092249899772" width="84" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="521.4686383979018" y="987.6092249899772" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">日志与可观测性</text>
+<line x1="635.4201293581075" y1="826.5247584249853" x2="551.9836351897319" y2="898.2070535953453" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="551.9836351897319" cy="898.2070535953453" rx="50" ry="25" fill="#E74C3C" opacity="0.85" />
+<text x="551.9836351897319" y="903.2070535953453" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">版本与实验</text>
+<line x1="551.9836351897319" y1="898.2070535953453" x2="522.1879275800857" y2="983.1318191707678" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="468.18792758008567" y="963.1318191707678" width="108" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="522.1879275800857" y="988.1318191707678" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">数据/模型版本管理</text>
+<line x1="551.9836351897319" y1="898.2070535953453" x2="483.7174126883337" y2="956.8562041892762" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="411.7174126883337" y="936.8562041892762" width="144" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="483.7174126883337" y="961.8562041892762" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">实验追踪(MLflow)</text>
+<line x1="551.9836351897319" y1="898.2070535953453" x2="463.5387769861547" y2="914.8655966693696" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="423.5387769861547" y="894.8655966693696" width="80" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="463.5387769861547" y="919.8655966693696" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">A/B测试</text>
+<line x1="635.4201293581075" y1="826.5247584249853" x2="528.6875994677479" y2="853.1361669409488" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="528.6875994677479" cy="853.1361669409488" rx="50" ry="25" fill="#E74C3C" opacity="0.85" />
+<text x="528.6875994677479" y="858.1361669409488" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">责任AI</text>
+<line x1="528.6875994677479" y1="853.1361669409488" x2="463.94701743726927" y2="915.6554202822585" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="373.94701743726927" y="895.6554202822585" width="180" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="463.94701743726927" y="920.6554202822585" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">可解释性(SHAP/LIME)</text>
+<line x1="528.6875994677479" y1="853.1361669409488" x2="441.3609841029082" y2="874.909137544919" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="401.3609841029082" y="854.909137544919" width="80" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="441.3609841029082" y="879.909137544919" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">公平性与偏见</text>
+<line x1="528.6875994677479" y1="853.1361669409488" x2="442.17404683329914" y2="828.3288049174189" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="402.17404683329914" y="808.3288049174189" width="80" height="40" rx="8" fill="#E74C3C" opacity="0.75" />
+<text x="442.17404683329914" y="833.3288049174189" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">隐私与合规</text>
+<line x1="800" y1="600" x2="533.704175437357" y2="686.5247584249853" stroke="#666666" stroke-width="2.5" />
+<ellipse cx="533.704175437357" cy="686.5247584249853" rx="60" ry="35" fill="#27AE60" opacity="0.95" />
+<text x="533.704175437357" y="691.5247584249853" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="500" class="node-text">工具与框架</text>
+<line x1="533.704175437357" y1="686.5247584249853" x2="460.09980873788254" y2="768.2706892274987" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="460.09980873788254" cy="768.2706892274987" rx="56" ry="25" fill="#27AE60" opacity="0.85" />
+<text x="460.09980873788254" y="773.2706892274987" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">Python生态</text>
+<line x1="460.09980873788254" y1="768.2706892274987" x2="441.3877565642842" y2="856.3039732935412" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="401.3877565642842" y="836.3039732935412" width="80" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="441.3877565642842" y="861.3039732935412" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">NumPy</text>
+<line x1="460.09980873788254" y1="768.2706892274987" x2="399.8780541655853" y2="835.1537235204642" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="359.8780541655853" y="815.1537235204642" width="80" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="399.8780541655853" y="840.1537235204642" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">Pandas</text>
+<line x1="460.09980873788254" y1="768.2706892274987" x2="374.5047222713187" y2="796.082218721244" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="302.5047222713187" y="776.082218721244" width="144" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="374.5047222713187" y="801.082218721244" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">scikit-learn</text>
+<line x1="533.704175437357" y1="686.5247584249853" x2="429.0879586448901" y2="720.5166278062295" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="429.0879586448901" cy="720.5166278062295" rx="50" ry="25" fill="#27AE60" opacity="0.85" />
+<text x="429.0879586448901" y="725.5166278062295" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">深度学习框架</text>
+<line x1="429.0879586448901" y1="720.5166278062295" x2="368.86620407259284" y2="787.399662099195" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="308.86620407259284" y="767.399662099195" width="120" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="368.86620407259284" y="792.399662099195" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">TensorFlow</text>
+<line x1="429.0879586448901" y1="720.5166278062295" x2="343.49287217832625" y2="748.3281572999748" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="303.49287217832625" y="728.3281572999748" width="80" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="343.49287217832625" y="753.3281572999748" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">Keras</text>
+<line x1="429.0879586448901" y1="720.5166278062295" x2="341.0546745788476" y2="701.8045756326311" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="299.0546745788476" y="681.8045756326311" width="84" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="341.0546745788476" y="706.8045756326311" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">PyTorch</text>
+<line x1="533.704175437357" y1="686.5247584249853" x2="426.1079393566384" y2="663.6544724350317" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="426.1079393566384" cy="663.6544724350317" rx="50" ry="25" fill="#27AE60" opacity="0.85" />
+<text x="426.1079393566384" y="668.6544724350317" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">工程化工具</text>
+<line x1="426.1079393566384" y1="663.6544724350317" x2="340.51285289007456" y2="691.4660019287769" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="300.51285289007456" y="671.4660019287769" width="80" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="340.51285289007456" y="696.4660019287769" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">MLflow</text>
+<line x1="426.1079393566384" y1="663.6544724350317" x2="338.0746552905959" y2="644.9424202614333" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="290.0746552905959" y="624.9424202614333" width="96" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="338.0746552905959" y="649.9424202614333" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">Kubeflow</text>
+<line x1="426.1079393566384" y1="663.6544724350317" x2="359.22490506367296" y2="603.4327178627344" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="317.22490506367296" y="583.4327178627344" width="84" height="40" rx="8" fill="#27AE60" opacity="0.75" />
+<text x="359.22490506367296" y="608.4327178627344" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">Airflow</text>
+<line x1="800" y1="600" x2="533.704175437357" y2="513.4752415750147" stroke="#666666" stroke-width="2.5" />
+<ellipse cx="533.704175437357" cy="513.4752415750147" rx="60" ry="35" fill="#F39C12" opacity="0.95" />
+<text x="533.704175437357" y="518.4752415750147" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="500" class="node-text">应用场景</text>
+<line x1="533.704175437357" y1="513.4752415750147" x2="431.71395143501036" y2="554.6819668507651" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="431.71395143501036" cy="554.6819668507651" rx="50" ry="25" fill="#F39C12" opacity="0.85" />
+<text x="431.71395143501036" y="559.6819668507651" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">计算机视觉</text>
+<line x1="431.71395143501036" y1="554.6819668507651" x2="376.3044186557011" y2="625.6029346753701" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="336.3044186557011" y="605.6029346753701" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="376.3044186557011" y="630.6029346753701" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">图像分类</text>
+<line x1="431.71395143501036" y1="554.6819668507651" x2="348.2674045239995" y2="588.3965602581972" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="308.2674045239995" y="568.3965602581972" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="348.2674045239995" y="593.3965602581972" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">目标检测</text>
+<line x1="431.71395143501036" y1="554.6819668507651" x2="342.58982524826905" y2="542.1563877643592" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="302.58982524826905" y="522.1563877643592" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="342.58982524826905" y="547.1563877643592" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">语义分割</text>
+<line x1="533.704175437357" y1="513.4752415750147" x2="424.0688377524613" y2="504.52578736155033" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="424.0688377524613" cy="504.52578736155033" rx="50" ry="25" fill="#F39C12" opacity="0.85" />
+<text x="424.0688377524613" y="509.52578736155033" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">自然语言处理</text>
+<line x1="424.0688377524613" y1="504.52578736155033" x2="342.72379845709446" y2="543.0353262062993" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="302.72379845709446" y="523.0353262062993" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="342.72379845709446" y="548.0353262062993" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">文本分类</text>
+<line x1="424.0688377524613" y1="504.52578736155033" x2="334.3671978284558" y2="497.2035066414431" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="294.3671978284558" y="477.2035066414431" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="334.3671978284558" y="502.2035066414431" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">机器翻译</text>
+<line x1="424.0688377524613" y1="504.52578736155033" x2="350.0460791772017" y2="453.3336862822937" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="310.0460791772017" y="433.3336862822937" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="350.0460791772017" y="458.3336862822937" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">问答与摘要</text>
+<line x1="533.704175437357" y1="513.4752415750147" x2="439.74696686349915" y2="456.27346750280105" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="439.74696686349915" cy="456.27346750280105" rx="50" ry="25" fill="#F39C12" opacity="0.85" />
+<text x="439.74696686349915" y="461.27346750280105" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">推荐系统</text>
+<line x1="439.74696686349915" y1="456.27346750280105" x2="349.7713351573476" y2="454.17926142913603" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="309.7713351573476" y="434.17926142913603" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="349.7713351573476" y="459.17926142913603" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">协同过滤</text>
+<line x1="439.74696686349915" y1="456.27346750280105" x2="362.87288712125184" y2="409.4720159891717" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="322.87288712125184" y="389.4720159891717" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="362.87288712125184" y="414.4720159891717" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">CTR预估</text>
+<line x1="439.74696686349915" y1="456.27346750280105" x2="396.57278667097694" y2="377.3051816868887" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="356.57278667097694" y="357.3051816868887" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="396.57278667097694" y="382.3051816868887" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">排序与重排</text>
+<line x1="533.704175437357" y1="513.4752415750147" x2="475.41305637170433" y2="420.1899509978079" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="475.41305637170433" cy="420.1899509978079" rx="50" ry="25" fill="#F39C12" opacity="0.85" />
+<text x="475.41305637170433" y="425.1899509978079" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">时间序列</text>
+<line x1="475.41305637170433" y1="420.1899509978079" x2="395.94777301440087" y2="377.9375103470778" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="355.94777301440087" y="357.9375103470778" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="395.94777301440087" y="382.9375103470778" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">预测</text>
+<line x1="475.41305637170433" y1="420.1899509978079" x2="427.7203225907158" y2="343.8656223437296" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="387.7203225907158" y="323.8656223437296" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="427.7203225907158" y="348.8656223437296" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">异常检测</text>
+<line x1="475.41305637170433" y1="420.1899509978079" x2="472.2721016684792" y2="330.2447765660893" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="432.2721016684792" y="310.2447765660893" width="80" height="40" rx="8" fill="#F39C12" opacity="0.75" />
+<text x="472.2721016684792" y="335.2447765660893" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">需求与价格</text>
+<line x1="800" y1="600" x2="635.4201293581075" y2="373.4752415750147" stroke="#666666" stroke-width="2.5" />
+<ellipse cx="635.4201293581075" cy="373.4752415750147" rx="60" ry="35" fill="#9B59B6" opacity="0.95" />
+<text x="635.4201293581075" y="378.4752415750147" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="500" class="node-text">常见陷阱</text>
+<line x1="635.4201293581075" y1="373.4752415750147" x2="534.9301290174215" y2="328.73421083667665" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="534.9301290174215" cy="328.73421083667665" rx="50" ry="25" fill="#9B59B6" opacity="0.85" />
+<text x="534.9301290174215" y="333.73421083667665" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">泛化问题</text>
+<line x1="534.9301290174215" y1="328.73421083667665" x2="445.1493644940373" y2="322.4561281997054" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="405.1493644940373" y="302.4561281997054" width="80" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="445.1493644940373" y="327.4561281997054" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">过拟合</text>
+<line x1="534.9301290174215" y1="328.73421083667665" x2="470.18954698694284" y2="266.2149574953669" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="430.18954698694284" y="246.2149574953669" width="80" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="470.18954698694284" y="271.2149574953669" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">欠拟合</text>
+<line x1="635.4201293581075" y1="373.4752415750147" x2="570.7637516059355" y2="284.4833721937705" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="570.7637516059355" cy="284.4833721937705" rx="50" ry="25" fill="#9B59B6" opacity="0.85" />
+<text x="570.7637516059355" y="289.4833721937705" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">数据问题</text>
+<line x1="570.7637516059355" y1="284.4833721937705" x2="488.5446604181014" y2="247.87707431694847" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="448.5446604181014" y="227.87707431694847" width="80" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="488.5446604181014" y="252.87707431694847" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">数据泄漏</text>
+<line x1="570.7637516059355" y1="284.4833721937705" x2="517.8630788996129" y2="211.67184270002525" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="477.8630788996129" y="191.67184270002525" width="80" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="517.8630788996129" y="216.67184270002525" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">类别不平衡</text>
+<line x1="570.7637516059355" y1="284.4833721937705" x2="561.3561899118466" y2="194.97640161062589" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="521.3561899118466" y="174.97640161062589" width="80" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="561.3561899118466" y="199.97640161062589" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">采样偏差</text>
+<line x1="635.4201293581075" y1="373.4752415750147" x2="623.9219983986657" y2="264.0778330845046" stroke="#666666" stroke-width="2.0" />
+<ellipse cx="623.9219983986657" cy="264.0778330845046" rx="50" ry="25" fill="#9B59B6" opacity="0.85" />
+<text x="623.9219983986657" y="269.0778330845046" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="500" class="node-text">实践建议</text>
+<line x1="623.9219983986657" y1="264.0778330845046" x2="571.0213256923431" y2="191.26630359075938" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="529.0213256923431" y="171.26630359075938" width="84" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="571.0213256923431" y="196.26630359075938" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">基线模型与对比</text>
+<line x1="623.9219983986657" y1="264.0778330845046" x2="614.5144367045768" y2="174.57086250136" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="572.5144367045768" y="154.57086250136" width="84" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="614.5144367045768" y="179.57086250136" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">严格的验证方案</text>
+<line x1="623.9219983986657" y1="264.0778330845046" x2="660.5282962754876" y2="181.85874189667052" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="618.5282962754876" y="161.85874189667052" width="84" height="40" rx="8" fill="#9B59B6" opacity="0.75" />
+<text x="660.5282962754876" y="186.85874189667052" text-anchor="middle" fill="#333333" font-size="12" font-weight="500" class="node-text">良好的数据治理</text>
+</svg>
